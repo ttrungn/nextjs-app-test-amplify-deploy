@@ -1,0 +1,21 @@
+# Features folder
+# Each feature should contain:
+# - api/ - API functions and React Query hooks
+# - components/ - Feature-specific components
+#
+# Example structure:
+# features/
+#   auth/
+#     api/
+#       login.ts
+#       register.ts
+#     components/
+#       login-form.tsx
+#       register-form.tsx
+#   users/
+#     api/
+#       get-users.ts
+#       get-user.ts
+#     components/
+#       user-list.tsx
+#       user-card.tsx
